@@ -1,0 +1,46 @@
+<h1 class="my-3 text-primary">Editar Camiseta</h1>
+<div class="card shadow">
+  <form class="m-3">
+    <div class="row mb-3">
+      <div class="col-md-12">
+        <label>Nome da Camiseta</label>
+        <input type="text" class="form-control" placeholder="Ex: Camiseta Dri-FIT Preta" name="nomeProduto" [(ngModel)]="produto.nome" />
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <label>Preço (R$)</label>
+        <input type="number" class="form-control" placeholder="0.00" name="preco" [(ngModel)]="produto.precoProduto" />
+      </div>
+      <div class="col-md-6">
+        <label>Validade</label>
+        <input type="date" class="form-control" name="validade" [(ngModel)]="produto.validade" />
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-12">
+        <label>URL da Foto</label>
+        <input type="text" class="form-control" placeholder="https://..." name="foto" [(ngModel)]="produto.foto" />
+        @if (produto.foto) {
+          <img [src]="produto.foto" class="mt-2 rounded" style="height: 120px; object-fit: cover;" alt="preview">
+        }
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-12">
+        <label>Tamanhos disponíveis</label>
+        <input type="text" class="form-control" placeholder="Ex: P / M / G / GG" name="tamanhos" [(ngModel)]="produto.tamanhos" />
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <button class="btn btn-secondary" routerLink="/produtos">Voltar</button>
+        <button class="btn btn-warning float-end" (click)="salvarProduto()">Salvar</button>
+      </div>
+    </div>
+  </form>
+</div>

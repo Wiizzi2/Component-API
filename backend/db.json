@@ -1,0 +1,68 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Camiseta Dri-FIT Básica Preta",
+      "validade": "2027-12-31",
+      "precoProduto": 89.9,
+      "foto": "https://i.pinimg.com/736x/c1/52/7c/c1527cf00ae8a1cb0f37c11e9f73c981.jpg",
+      "tamanhos": "P / M / G / GG"
+    },
+    {
+      "id": 2,
+      "nome": "Camiseta Dri-FIT Listrada Azul",
+      "validade": "2027-12-31",
+      "precoProduto": 99.9,
+      "foto": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=400&fit=crop",
+      "tamanhos": "P / M / G"
+    },
+    {
+      "id": 3,
+      "nome": "Camiseta Dri-FIT Cinza Mescla",
+      "validade": "2027-12-31",
+      "precoProduto": 79.9,
+      "foto": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=400&fit=crop",
+      "tamanhos": "M / G / GG"
+    },
+    {
+      "id": 4,
+      "nome": "Camiseta Dri-FIT Branca Classic",
+      "validade": "2027-12-31",
+      "precoProduto": 85,
+      "foto": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=400&fit=crop",
+      "tamanhos": "P / M / G / GG"
+    },
+    {
+      "id": 5,
+      "nome": "Camiseta Dri-FIT Verde Militar",
+      "validade": "2027-12-31",
+      "precoProduto": 94.9,
+      "foto": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=400&fit=crop",
+      "tamanhos": "P / M / G"
+    },
+    {
+      "id": 6,
+      "nome": "Camiseta Dri-FIT Esportiva Vermelha",
+      "validade": "2027-12-31",
+      "precoProduto": 109.9,
+      "foto": "https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=400&h=400&fit=crop",
+      "tamanhos": "M / G / GG"
+    },
+    {
+      "id": 7,
+      "nome": "Camiseta Dri-FIT Marinho Slim",
+      "validade": "2027-12-31",
+      "precoProduto": 92,
+      "foto": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&h=400&fit=crop",
+      "tamanhos": "P / M / G"
+    },
+    {
+      "id": 8,
+      "nome": "Camiseta Dri-FIT Camuflada",
+      "validade": "2027-12-31",
+      "precoProduto": 119.9,
+      "foto": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=400&fit=crop",
+      "tamanhos": "M / G / GG / XGG"
+    }
+  ]
+}

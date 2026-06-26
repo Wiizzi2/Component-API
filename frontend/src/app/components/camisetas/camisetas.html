@@ -1,0 +1,25 @@
+<div class="container my-4">
+  <h2 class="mb-4">Camisetas Dri-FIT Masculinas</h2>
+
+  @if (camisetas.length === 0) {
+    <p class="text-muted">Nenhuma camiseta disponível no momento.</p>
+  }
+
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+    @for (camiseta of camisetas; track camiseta.id) {
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img [src]="camiseta.foto" class="card-img-top" alt="{{ camiseta.nome }}" style="height: 220px; object-fit: cover;">
+          <div class="card-body">
+            <h6 class="card-title">{{ camiseta.nome }}</h6>
+            <p class="card-text text-muted small">Tamanhos: {{ camiseta.tamanhos }}</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <span class="fw-bold">{{ camiseta.precoProduto | currency:'BRL' }}</span>
+            <button class="btn btn-dark btn-sm">Comprar</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
